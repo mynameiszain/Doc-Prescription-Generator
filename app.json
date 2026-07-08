@@ -1,0 +1,23 @@
+{
+  "expo": {
+    "name": "Doc Ease",
+    "slug": "doc-ease",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.docease.app"
+    },
+    "android": {
+      "package": "com.docease.app",
+      "adaptiveIcon": {
+        "foregroundColor": "#E63329",
+        "backgroundColor": "#FFFFFF"
+      },
+      "navigationBarColor": "#FFFFFF",
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
